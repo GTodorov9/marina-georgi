@@ -96,6 +96,9 @@ function findGuest(code) {
   return i < 0 ? null : { row: i + 2, code: rows[i][0], name: rows[i][1], seats: Number(rows[i][2]) || 1 };
 }
 
+// Guests' text goes into the sheet as plain text, never as a formula
+const text = (v, max) => { const s = String(v || "").slice(0, max); return /^[=+\-@\t\r]/.test(s) ? "'" + s : s; };
+
 const json = (o) => ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON);
 
 /* ---------- web app ---------- */
@@ -116,9 +119,9 @@ function doPost(e) {
     const guest = findGuest(d.code);
     const yes = d.attending === "yes";
     ss.getSheetByName(ANSWERS).appendRow([
-      new Date(), d.code || "", guest ? guest.name : "", String(d.name || "").slice(0, 120),
+      new Date(), text(d.code, 20), guest ? guest.name : "", text(d.name, 120),
       yes ? "Ще дойде" : "Няма да дойде", yes ? Number(d.adults) || 0 : 0, yes ? Number(d.children) || 0 : 0,
-      String(d.menu || "").slice(0, 200), String(d.allergies || "").slice(0, 300), String(d.ua || "").slice(0, 120),
+      text(d.menu, 200), text(d.allergies, 300), text(d.ua, 120),
     ]);
     if (guest) {
       const g = ss.getSheetByName(GUESTS);

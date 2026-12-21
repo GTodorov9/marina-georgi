@@ -509,16 +509,36 @@
       }
     }
 
+    // A plain tap (no scratching) also uncovers the circle, so nobody gets stuck on the gesture
+    let tapAt = 0, tapFrom = null;
     canvas.addEventListener("pointerdown", (e) => {
       if (done) return;
       down = true; last = null;
+      tapAt = performance.now(); tapFrom = point(e);
       canvas.setPointerCapture(e.pointerId);
-      scratchTo(point(e));
+      scratchTo(tapFrom);
     });
     canvas.addEventListener("pointermove", (e) => { if (down && !done) scratchTo(point(e)); });
-    const up = () => { if (down) { down = false; last = null; if (!done) check(); } };
+    const up = (e) => {
+      if (!down) return;
+      down = false; last = null;
+      if (done) return;
+      const p = e.type === "pointerup" && tapFrom ? point(e) : null;
+      const tap = p && performance.now() - tapAt < 400 && Math.hypot(p.x - tapFrom.x, p.y - tapFrom.y) < 10;
+      if (tap) finish(); else check();
+    };
     canvas.addEventListener("pointerup", up);
     canvas.addEventListener("pointercancel", up);
+
+    // Keyboard and screen readers: the circle is a button; Enter or Space uncovers it
+    el.tabIndex = 0;
+    el.setAttribute("role", "button");
+    el.setAttribute("aria-label", `Открийте: ${el.parentElement.querySelector(".rd-label").textContent}`);
+    el.addEventListener("keydown", (e) => {
+      if (e.key !== "Enter" && e.key !== " ") return;
+      e.preventDefault();
+      finish();
+    });
 
     paint();
     return {
@@ -775,7 +795,10 @@
       try {
         if (cfg.rsvpEndpoint) {
           // text/plain avoids a CORS preflight (works with Google Apps Script web apps)
-          await fetch(cfg.rsvpEndpoint, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(data) });
+          // (and the script's reply is readable, so a failed save is not shown as a success)
+          const res = await fetch(cfg.rsvpEndpoint, { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(data) });
+          const reply = await res.json();
+          if (!reply || !reply.ok) throw new Error("rsvp not saved");
           try { localStorage.setItem("rsvp-sent", JSON.stringify({ code: data.code, attending: data.attending, at: data.submittedAt })); } catch (_) {}
         } else {
           try {
@@ -791,7 +814,7 @@
           ? `Очакваме ви с нетърпение на ${cfg.dateText}!`
           : "Ще ни липсвате! Благодарим ви, че ни уведомихте.";
       } catch (_) {
-        err.textContent = "Нещо се обърка. Моля, опитайте отново.";
+        err.textContent = "Отговорът не беше изпратен. Моля, опитайте отново след малко.";
         err.hidden = false;
       } finally {
         btn.disabled = false;
