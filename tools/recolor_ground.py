@@ -18,9 +18,10 @@ def lab2rgb(L):
 out, tL, ta, tb = sys.argv[1], *map(float, sys.argv[2:5])
 a = np.asarray(Image.open(__file__.rsplit('/tools/', 1)[0] + '/assets/hero.webp').convert('RGB')).astype(np.float64) / 255
 lab = rgb2lab(a); L, A, B = lab[..., 0], lab[..., 1], lab[..., 2]; C = np.hypot(A, B); h = np.degrees(np.arctan2(B, A))
-# weight: how much a pixel belongs to the peach ground (hue 44-80 deg, light, moderate chroma)
+# weight: how much a pixel belongs to the peach ground (hue 44-80 deg, light, moderate chroma;
+# low-chroma greys such as the mountain and the lighthouse are left alone)
 d = np.maximum(0, np.maximum(44 - h, h - 80))
-w = np.exp(-(d / 8) ** 2 / 2) / (1 + np.exp(-(L - 64) / 4)) * np.clip(C / 8, 0, 1) / (1 + np.exp((C - 37) / 2.5))
+w = np.exp(-(d / 8) ** 2 / 2) / (1 + np.exp(-(L - 64) / 4)) * np.clip((C - 11) / 8, 0, 1) / (1 + np.exp((C - 37) / 2.5))
 k = 1 - .9 * w
 res = np.stack([L + w * (tL - L) * .75, A * k + w * ta, B * k + w * tb], -1)
 rgb = (lab2rgb(res) * 255).round().astype(np.uint8)
