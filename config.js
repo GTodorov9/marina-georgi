@@ -16,8 +16,6 @@ window.WEDDING = {
     { time: "17:00", title: "Посрещане на гостите", place: "Резиденция Тера" },
     { time: "17:30", title: "Изнесен ритуал", place: "Английският двор" },
     { time: "19:00", title: "Вечеря", place: "Le Grand Salon" },
-    { time: "21:00", title: "Първи танц", place: "Le Grand Salon" },        // MOCK
-    { time: "22:30", title: "Сватбена торта", place: "Le Grand Salon" },    // MOCK
     { time: "23:00", title: "Парти до зори", place: "" },                   // MOCK
   ],
   // RSVP

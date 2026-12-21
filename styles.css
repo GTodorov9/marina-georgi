@@ -588,7 +588,9 @@ body {
   margin-right: -.4em;
 }
 .hero-kicker { margin-top: 26px; font-size: 14px; letter-spacing: .42em; }
-.hero-save   { font-size: 12.5px; letter-spacing: .4em; opacity: .95; }
+.hero-save   { font-size: 12.5px; letter-spacing: .4em; }
+/* small lines read in warm brown: cream on the peach sky was too faint */
+.hero-kicker, .hero-save { color: #6f3d2c; text-shadow: 0 0 10px rgba(255, 236, 214, .55); }
 
 .hero-divider {
   display: block;
@@ -596,7 +598,7 @@ body {
   width: 132px;
   height: 1px;
   margin: 14px auto;
-  background: linear-gradient(90deg, transparent, rgba(255, 250, 243, .95) 20%, rgba(255, 250, 243, .95) 80%, transparent);
+  background: linear-gradient(90deg, transparent, rgba(111, 61, 44, .8) 20%, rgba(111, 61, 44, .8) 80%, transparent);
 }
 .hero-divider::after {
   content: "";
@@ -607,8 +609,7 @@ body {
   height: 5px;
   translate: -50% -50%;
   border-radius: 50%;
-  background: #fffaf3;
-  box-shadow: 0 0 8px rgba(255, 240, 210, .9);
+  background: #6f3d2c;
 }
 
 /* Staggered entrance */
