@@ -215,10 +215,10 @@ figure { max-width: var(--w); }
 .a-back .time { font-size: 15pt; }
 .a-back .qr { width: 24mm; height: 24mm; margin-top: 3mm; }
 
-/* back: no ruled panel; one emblem from the couple's painting (two flamingos making a heart) */
+/* back: no ruled panel; painted rose sprays in two opposite corners */
 .a-back { background: #f0e7de; }
-.a-back .frame { border: 0; outline: 0; background: none; inset: 6mm 14mm 9mm; gap: 3.6mm; }
-.emblem { width: 62mm; height: auto; display: block; margin-bottom: -4mm; }
-.a-back .invite-line { margin-bottom: 0; }
+.roses { position: absolute; inset: 0; width: 100%; height: 100%; }
+.a-back .frame { border: 0; outline: 0; background: none; inset: 30mm 18mm 30mm; gap: 5mm; }
+.a-back .invite-line { margin-bottom: 0; font-size: 15pt; }
 
 @media print { body { background: #fff; } .face, .spread { box-shadow: none; } }
