@@ -225,7 +225,7 @@ figure { max-width: var(--w); }
 /* ---------- final pass after the print review: 120 x 170 mm, one paper colour, QR on the paper ---------- */
 :root { --paper-card: #efe8df; --bleed: 0mm; }
 .a-front, .a-back { background: var(--paper-card); }
-.a-art { bottom: calc(-25mm * 1); }
+.a-art { bottom: -30.5mm; }
 .a-front-text { top: calc(22mm + var(--bleed)); color: #5e3524; }
 .a-front .kicker { color: #8a5a4c; }
 .a-front .script.one { font-size: 32pt; }
