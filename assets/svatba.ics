@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Marina i Georgi//Svatba//BG
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:svatba-20270605@marina-georgi
+DTSTAMP:20261221T000000Z
+DTSTART:20270605T113000Z
+DTEND:20270605T205900Z
+SUMMARY:Сватбата на Марина и Георги
+LOCATION:Катедрален храм „Света Неделя“\, п
+ л. „Света Неделя“ 20\, София
+DESCRIPTION:14:30 Църковен брак в Катедрален хр
+ ам „Света Неделя“.\n17:00 Резиденция Тера
+ \, бул. „Андрей Сахаров“ 56\, Младост 1.\nП
+ окана и програма: https://gtodorov9.github.io/marina-georg
+ i/
+URL:https://gtodorov9.github.io/marina-georgi/
+END:VEVENT
+END:VCALENDAR

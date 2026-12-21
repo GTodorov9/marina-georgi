@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400;1,500;1,600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=202612210006">
+  <link rel="stylesheet" href="styles.css?v=202612210007">
   <link rel="preload" as="image" href="assets/paper.webp?v=3">
   <link rel="preload" as="image" href="assets/seal.webp?v=2">
   <link rel="preload" as="image" href="assets/seal-lines.webp?v=2">
@@ -124,9 +124,9 @@
         </div>
         <div class="hero-text">
           <h1 class="hero-names">
-            <span class="rise" style="--i:0" data-name1></span>
+            <span class="rise" style="--i:0" data-name1>Марина</span>
             <span class="rise hero-amp" style="--i:1">&amp;</span>
-            <span class="rise" style="--i:2" data-name2></span>
+            <span class="rise" style="--i:2" data-name2>Георги</span>
           </h1>
           <p class="hero-kicker rise" style="--i:3">Сватбен ден</p>
           <span class="hero-divider rise" style="--i:4" aria-hidden="true"></span>
@@ -140,7 +140,7 @@
           <span class="press" style="--i:0">От морето</span>
           <span class="press" style="--i:1">до планината</span>
         </h2>
-        <p class="arrived-text press" style="--i:2">Тя е от Бургас, той е от София.<br>Нашата история продължава и искаме<br>да сте част от нея.</p>
+        <p class="arrived-text press" style="--i:2">Тя е от Бургас, той е от София.<br>Нашата история продължава&nbsp;—<br>и ще се радваме<br class="br-narrow"> да сте част от&nbsp;нея.</p>
       </section>
 
       <section class="reveal-date" id="revealDate">
@@ -186,6 +186,7 @@
           <div class="cd-unit"><span class="cd-num" data-cd="s">00</span><span class="cd-label">Секунди</span></div>
         </div>
         <p class="cd-done" hidden>Денят дойде!</p>
+        <a class="cd-cal reveal-up" href="assets/svatba.ics" download="svatba-marina-georgi.ics" type="text/calendar">Добави в календар</a>
       </section>
 
       <section class="schedule" id="schedule">
@@ -199,6 +200,10 @@
           <span class="sc-line-fill" id="lineFill" aria-hidden="true"></span>
           <img class="sc-rose" id="rose" src="assets/rose.webp?v=1" alt="" aria-hidden="true" onerror="this.classList.add('fallback')">
           <ol class="sc-list" id="scheduleList"></ol>
+        </div>
+        <div class="sc-notes reveal-up">
+          <p>След църковния брак има достатъчно време за път: от центъра до Резиденция Тера са около 15&nbsp;минути с&nbsp;кола. Очакваме ви там от&nbsp;17:00&nbsp;ч.</p>
+          <p>Изнесеният ритуал е на открито, в градината&nbsp;— изберете удобни обувки.</p>
         </div>
       </section>
 
@@ -225,7 +230,7 @@
           <ul class="v-info">
             <li class="reveal-up">
               <span class="v-info-icon" aria-hidden="true">M</span>
-              <span><b>Метро</b>Станция „Сердика“ — около 200 м, 3 минути пеша</span>
+              <span><b>Метро</b> Станция „Сердика“ — около 200 м, 3 минути пеша</span>
             </li>
           </ul>
         </div>
@@ -256,15 +261,15 @@
         <ul class="v-info">
           <li class="reveal-up">
             <span class="v-info-icon" aria-hidden="true">M</span>
-            <span><b>Метро</b>Станция „Младост 1“ — около 500 м, 7 минути пеша</span>
+            <span><b>Метро</b> Станция „Младост 1“ — около 500 м, 7 минути пеша</span>
           </li>
           <li class="reveal-up">
             <span class="v-info-icon" aria-hidden="true">P</span>
-            <span><b>Паркинг</b>Безплатни паркинги на няколко крачки от резиденцията</span>
+            <span><b>Паркинг</b> Безплатни паркинги на няколко крачки от резиденцията</span>
           </li>
           <li class="reveal-up">
             <span class="v-info-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg></span>
-            <span><b>От центъра</b>Около 15 минути с кола или такси</span>
+            <span><b>От центъра</b> Около 15 минути с кола или такси</span>
           </li>
         </ul>
       </section>
@@ -272,14 +277,14 @@
       <section class="rsvp" id="rsvp">
         <p class="rs-dear reveal-up" hidden></p>
         <h2 class="rs-title reveal-up">Потвърдете присъствието си</h2>
-        <p class="rs-text reveal-up">За да подготвим един незабравим празник,<br>очакваме вашия отговор<br>до <span data-rsvp-by></span></p>
+        <p class="rs-text reveal-up">За да подготвим един незабравим празник,<br>очакваме вашия отговор<br>до <span data-rsvp-by>1 май 2027 г.</span></p>
         <button class="rs-seal reveal-up" id="rsvpOpen" type="button" aria-haspopup="dialog" aria-controls="rsvpSheet">
           <span class="rs-seal-wax"></span>
           <span class="rs-seal-text">Отговор</span>
         </button>
         <p class="rs-hint reveal-up"><span aria-hidden="true">︿</span><br>Докоснете, за да отворите</p>
         <p class="rs-hope reveal-up">Надяваме се да ви видим там!</p>
-        <p class="rs-names reveal-up"><span data-name1></span> и <span data-name2></span></p>
+        <p class="rs-names reveal-up"><span data-name1>Марина</span> и <span data-name2>Георги</span></p>
 
         <footer class="closing">
           <img class="closing-art reveal-up" src="assets/closing.webp?v=1" alt="Морето на Бургас, Витоша и куполите на София, с два фламинго в средата" loading="lazy" onerror="this.hidden=true">
@@ -297,7 +302,7 @@
         <button class="sheet-close" type="button" aria-label="Затвори" data-close>×</button>
         <form class="rsvp-form" id="rsvpForm" novalidate>
           <h3 id="rsvpTitle">Ще бъдете ли с нас?</h3>
-          <p class="f-note">Моля, отговорете до <span data-rsvp-by></span></p>
+          <p class="f-note">Моля, отговорете до <span data-rsvp-by>1 май 2027 г.</span></p>
 
           <!-- Step 1: the answer, as two big buttons -->
           <div class="f-answer" role="radiogroup" aria-label="Ще присъствате ли?">
@@ -375,7 +380,7 @@
   </main>
 
 
-  <script src="config.js?v=202612210006"></script>
-  <script src="main.js?v=202612210006"></script>
+  <script src="config.js?v=202612210007"></script>
+  <script src="main.js?v=202612210007"></script>
 </body>
 </html>

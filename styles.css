@@ -664,18 +664,11 @@ body {
     linear-gradient(180deg, var(--sky-low) 0%, var(--paper-peach) 40%, var(--paper-peach) 100%);
 }
 
-/* Debossed into the paper: darker fill, dark upper edge (shadow inside the press),
-   light lower edge (paper catching the light) */
-.arrived-title {
-  color: #e3a982;
-  text-shadow:
-    0 -1px 1px rgba(120, 60, 30, .35),
-    0 1.5px 0 rgba(255, 248, 240, .9);
-}
-.arrived-text {
-  color: #9a5f42;
-  text-shadow: 0 1px 0 rgba(255, 248, 240, .7);
-}
+/* Plain deep sepia, no bevel: the pressed-in look was too faint to read on phones */
+.arrived-title { color: #5e3524; }
+.arrived-text { color: #6f3d2c; margin-top: 6px; }
+/* the last sentence breaks in two only on narrow phones */
+@media (min-width: 480px) { .br-narrow { display: none; } }
 .arrived-title {
   display: flex;
   flex-direction: column;
@@ -2203,4 +2196,37 @@ body {
   .petal { display: none; }
   .card-shade, .card-lines, .pocket, .glow, .rise, .press, .hero-bg, .reveal-up, .sc-item, .sheet-panel, .sheet-backdrop { transition-duration: .01s !important; transition-delay: 0s !important; }
   .cd-num.tick { animation: none !important; }
+}
+
+/* ---------- Add to calendar (under the countdown) ---------- */
+.cd-cal {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 11px 22px 10px;
+  border: 1px solid rgba(111, 61, 44, .55);
+  border-radius: 999px;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: #6f3d2c;
+}
+.cd-cal:active { transform: translateY(1px); background: rgba(111, 61, 44, .08); }
+.cd-cal:focus-visible { outline: 2px solid #b97d55; outline-offset: 4px; }
+
+/* ---------- Practical notes under the programme ---------- */
+.sc-notes {
+  max-width: 340px;
+  margin: 44px auto 8px;
+  padding-top: 22px;
+  border-top: 1px solid rgba(111, 61, 44, .25);
+  display: grid;
+  gap: 12px;
+  font-style: italic;
+  font-size: 17px;
+  line-height: 1.45;
+  text-wrap: balance;
+  color: #7a4a33;
 }

@@ -19,7 +19,7 @@ window.WEDDING = {
     { time: "23:00", title: "Парти до зори", place: "" },                   // MOCK
   ],
   // RSVP
-  rsvpBy: "01 май 2027",           // MOCK deadline
+  rsvpBy: "1 май 2027 г.",           // MOCK deadline
   // Where answers are POSTed (e.g. a Google Apps Script web-app URL that appends to a
   // Sheet). Empty = answers are only kept in this browser (for testing).
   rsvpEndpoint: "https://script.google.com/macros/s/AKfycbyEYv771NgxOTwbpMvp1oZL_bMzsOVk09EIkpX6c-0MpzMK6MUMUE6WF2YCUJTzeovB/exec",

@@ -778,6 +778,8 @@
       if (data.attending === "yes") {
         data.adults = counts.adults;
         data.children = counts.children;
+        // safety net: the menu cards always add up to the guests, but never send a mismatch
+        if (Object.values(menuCounts).reduce((a, b) => a + b, 0) !== total()) { err.textContent = "Моля, изберете меню за всеки гост."; err.hidden = false; return; }
         data.menu = Object.entries(menuCounts).filter(([, n]) => n > 0).map(([k, n]) => `${k} × ${n}`).join(", ");
       }
       data.submittedAt = new Date().toISOString();
