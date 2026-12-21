@@ -1,0 +1,285 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 180">
+<defs><pattern id="net" width="1.6" height="1.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0H1.6M0 0V1.6" stroke="#fff" stroke-width=".22" fill="none"/></pattern>
+<g id="u"><circle r="4.75" fill="#fffdf9"/><circle r="4.75" fill="none" stroke="#d9cfbf" stroke-width=".12"/><circle cx="3.75" cy="0.00" r=".34" fill="#d8cdbb"/><circle cx="3.38" cy="1.63" r=".34" fill="#d8cdbb"/><circle cx="2.34" cy="2.93" r=".34" fill="#d8cdbb"/><circle cx="0.83" cy="3.66" r=".34" fill="#d8cdbb"/><circle cx="-0.83" cy="3.66" r=".34" fill="#d8cdbb"/><circle cx="-2.34" cy="2.93" r=".34" fill="#d8cdbb"/><circle cx="-3.38" cy="1.63" r=".34" fill="#d8cdbb"/><circle cx="-3.75" cy="0.00" r=".34" fill="#d8cdbb"/><circle cx="-3.38" cy="-1.63" r=".34" fill="#d8cdbb"/><circle cx="-2.34" cy="-2.93" r=".34" fill="#d8cdbb"/><circle cx="-0.83" cy="-3.66" r=".34" fill="#d8cdbb"/><circle cx="0.83" cy="-3.66" r=".34" fill="#d8cdbb"/><circle cx="2.34" cy="-2.93" r=".34" fill="#d8cdbb"/><circle cx="3.38" cy="-1.63" r=".34" fill="#d8cdbb"/><ellipse cx="0" cy="-1.55" rx=".62" ry="1.15" fill="#ddd3c3" transform="rotate(0)"/><ellipse cx="0" cy="-1.55" rx=".62" ry="1.15" fill="#ddd3c3" transform="rotate(60)"/><ellipse cx="0" cy="-1.55" rx=".62" ry="1.15" fill="#ddd3c3" transform="rotate(120)"/><ellipse cx="0" cy="-1.55" rx=".62" ry="1.15" fill="#ddd3c3" transform="rotate(180)"/><ellipse cx="0" cy="-1.55" rx=".62" ry="1.15" fill="#ddd3c3" transform="rotate(240)"/><ellipse cx="0" cy="-1.55" rx=".62" ry="1.15" fill="#ddd3c3" transform="rotate(300)"/><circle r=".55" fill="#fffdf9"/></g></defs>
+<rect width="130" height="180" fill="#e2d8c9"/>
+<rect x="4" y="4" width="122" height="172" fill="url(#net)"/>
+<rect x="4" y="4" width="122" height="172" fill="#fff" opacity=".28"/>
+<use href="#u" x="5.0" y="5.6"/>
+<use href="#u" x="5.0" y="174.4"/>
+<use href="#u" x="15.0" y="5.6"/>
+<use href="#u" x="15.0" y="174.4"/>
+<use href="#u" x="25.0" y="5.6"/>
+<use href="#u" x="25.0" y="174.4"/>
+<use href="#u" x="35.0" y="5.6"/>
+<use href="#u" x="35.0" y="174.4"/>
+<use href="#u" x="45.0" y="5.6"/>
+<use href="#u" x="45.0" y="174.4"/>
+<use href="#u" x="55.0" y="5.6"/>
+<use href="#u" x="55.0" y="174.4"/>
+<use href="#u" x="65.0" y="5.6"/>
+<use href="#u" x="65.0" y="174.4"/>
+<use href="#u" x="75.0" y="5.6"/>
+<use href="#u" x="75.0" y="174.4"/>
+<use href="#u" x="85.0" y="5.6"/>
+<use href="#u" x="85.0" y="174.4"/>
+<use href="#u" x="95.0" y="5.6"/>
+<use href="#u" x="95.0" y="174.4"/>
+<use href="#u" x="105.0" y="5.6"/>
+<use href="#u" x="105.0" y="174.4"/>
+<use href="#u" x="115.0" y="5.6"/>
+<use href="#u" x="115.0" y="174.4"/>
+<use href="#u" x="125.0" y="5.6"/>
+<use href="#u" x="125.0" y="174.4"/>
+<use href="#u" x="5.6" y="15.0"/>
+<use href="#u" x="124.4" y="15.0"/>
+<use href="#u" x="5.6" y="25.0"/>
+<use href="#u" x="124.4" y="25.0"/>
+<use href="#u" x="5.6" y="35.0"/>
+<use href="#u" x="124.4" y="35.0"/>
+<use href="#u" x="5.6" y="45.0"/>
+<use href="#u" x="124.4" y="45.0"/>
+<use href="#u" x="5.6" y="55.0"/>
+<use href="#u" x="124.4" y="55.0"/>
+<use href="#u" x="5.6" y="65.0"/>
+<use href="#u" x="124.4" y="65.0"/>
+<use href="#u" x="5.6" y="75.0"/>
+<use href="#u" x="124.4" y="75.0"/>
+<use href="#u" x="5.6" y="85.0"/>
+<use href="#u" x="124.4" y="85.0"/>
+<use href="#u" x="5.6" y="95.0"/>
+<use href="#u" x="124.4" y="95.0"/>
+<use href="#u" x="5.6" y="105.0"/>
+<use href="#u" x="124.4" y="105.0"/>
+<use href="#u" x="5.6" y="115.0"/>
+<use href="#u" x="124.4" y="115.0"/>
+<use href="#u" x="5.6" y="125.0"/>
+<use href="#u" x="124.4" y="125.0"/>
+<use href="#u" x="5.6" y="135.0"/>
+<use href="#u" x="124.4" y="135.0"/>
+<use href="#u" x="5.6" y="145.0"/>
+<use href="#u" x="124.4" y="145.0"/>
+<use href="#u" x="5.6" y="155.0"/>
+<use href="#u" x="124.4" y="155.0"/>
+<use href="#u" x="5.6" y="165.0"/>
+<use href="#u" x="124.4" y="165.0"/>
+<circle cx="10.0" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="10.0" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="12.5" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="12.5" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="15.0" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="15.0" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="17.5" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="17.5" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="20.0" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="20.0" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="22.5" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="22.5" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="25.0" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="25.0" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="27.5" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="27.5" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="30.0" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="30.0" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="32.5" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="32.5" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="35.0" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="35.0" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="37.5" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="37.5" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="40.0" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="40.0" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="42.5" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="42.5" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="45.0" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="45.0" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="47.5" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="47.5" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="50.0" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="50.0" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="52.5" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="52.5" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="55.0" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="55.0" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="57.5" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="57.5" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="60.0" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="60.0" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="62.5" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="62.5" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="65.0" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="65.0" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="67.5" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="67.5" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="70.0" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="70.0" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="72.5" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="72.5" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="75.0" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="75.0" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="77.5" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="77.5" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="80.0" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="80.0" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="82.5" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="82.5" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="85.0" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="85.0" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="87.5" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="87.5" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="90.0" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="90.0" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="92.5" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="92.5" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="95.0" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="95.0" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="97.5" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="97.5" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="100.0" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="100.0" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="102.5" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="102.5" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="105.0" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="105.0" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="107.5" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="107.5" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="110.0" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="110.0" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="112.5" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="112.5" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="115.0" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="115.0" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="117.5" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="117.5" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="120.0" cy="11.2" r=".8" fill="#fffdf9"/>
+<circle cx="120.0" cy="168.8" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="10.0" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="10.0" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="12.5" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="12.5" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="15.0" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="15.0" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="17.5" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="17.5" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="20.0" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="20.0" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="22.5" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="22.5" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="25.0" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="25.0" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="27.5" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="27.5" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="30.0" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="30.0" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="32.5" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="32.5" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="35.0" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="35.0" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="37.5" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="37.5" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="40.0" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="40.0" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="42.5" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="42.5" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="45.0" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="45.0" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="47.5" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="47.5" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="50.0" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="50.0" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="52.5" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="52.5" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="55.0" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="55.0" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="57.5" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="57.5" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="60.0" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="60.0" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="62.5" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="62.5" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="65.0" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="65.0" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="67.5" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="67.5" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="70.0" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="70.0" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="72.5" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="72.5" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="75.0" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="75.0" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="77.5" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="77.5" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="80.0" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="80.0" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="82.5" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="82.5" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="85.0" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="85.0" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="87.5" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="87.5" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="90.0" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="90.0" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="92.5" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="92.5" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="95.0" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="95.0" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="97.5" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="97.5" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="100.0" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="100.0" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="102.5" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="102.5" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="105.0" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="105.0" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="107.5" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="107.5" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="110.0" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="110.0" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="112.5" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="112.5" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="115.0" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="115.0" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="117.5" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="117.5" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="120.0" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="120.0" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="122.5" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="122.5" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="125.0" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="125.0" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="127.5" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="127.5" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="130.0" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="130.0" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="132.5" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="132.5" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="135.0" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="135.0" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="137.5" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="137.5" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="140.0" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="140.0" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="142.5" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="142.5" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="145.0" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="145.0" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="147.5" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="147.5" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="150.0" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="150.0" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="152.5" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="152.5" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="155.0" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="155.0" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="157.5" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="157.5" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="160.0" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="160.0" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="162.5" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="162.5" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="165.0" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="165.0" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="167.5" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="167.5" r=".8" fill="#fffdf9"/>
+<circle cx="11.2" cy="170.0" r=".8" fill="#fffdf9"/>
+<circle cx="118.8" cy="170.0" r=".8" fill="#fffdf9"/>
+</svg>
