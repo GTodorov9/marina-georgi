@@ -215,14 +215,10 @@ figure { max-width: var(--w); }
 .a-back .time { font-size: 15pt; }
 .a-back .qr { width: 24mm; height: 24mm; margin-top: 3mm; }
 
-/* back: no ruled panel; corners are pieces of the front painting (pines above, roses below) */
+/* back: no ruled panel; one emblem from the couple's painting (two flamingos making a heart) */
 .a-back { background: #f0e7de; }
-.a-back .frame { border: 0; outline: 0; background: none; inset: 10mm 14mm; }
-.corner { position: absolute; background: url("hero-neutral.webp") no-repeat; --s: 1.3; background-size: calc(130mm * var(--s)) auto; }
-/* background-position = -(source px) * 130/768 mm * scale */
-.corner.tl { left: 0; top: 0; width: 40mm; height: 42mm; background-position: 0 calc(-640 * .16927mm * var(--s)); -webkit-mask-image: radial-gradient(ellipse 100% 100% at 0 0, #000 50%, #0000 96%); mask-image: radial-gradient(ellipse 100% 100% at 0 0, #000 50%, #0000 96%); }
-.corner.tr { right: 0; top: 0; width: 40mm; height: 42mm; background-position: 100% calc(-640 * .16927mm * var(--s)); -webkit-mask-image: radial-gradient(ellipse 100% 100% at 100% 0, #000 50%, #0000 96%); mask-image: radial-gradient(ellipse 100% 100% at 100% 0, #000 50%, #0000 96%); }
-.corner.bl { left: 0; bottom: 0; width: 38mm; height: 40mm; background-position: 0 calc(-1035 * .16927mm * var(--s)); -webkit-mask-image: radial-gradient(ellipse 100% 100% at 0 100%, #000 50%, #0000 96%); mask-image: radial-gradient(ellipse 100% 100% at 0 100%, #000 50%, #0000 96%); }
-.corner.br { right: 0; bottom: 0; width: 38mm; height: 40mm; background-position: 100% calc(-1035 * .16927mm * var(--s)); -webkit-mask-image: radial-gradient(ellipse 100% 100% at 100% 100%, #000 50%, #0000 96%); mask-image: radial-gradient(ellipse 100% 100% at 100% 100%, #000 50%, #0000 96%); }
+.a-back .frame { border: 0; outline: 0; background: none; inset: 6mm 14mm 9mm; gap: 3.6mm; }
+.emblem { width: 62mm; height: auto; display: block; margin-bottom: -4mm; }
+.a-back .invite-line { margin-bottom: 0; }
 
 @media print { body { background: #fff; } .face, .spread { box-shadow: none; } }
