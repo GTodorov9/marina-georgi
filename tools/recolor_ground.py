@@ -24,6 +24,15 @@ d = np.maximum(0, np.maximum(44 - h, h - 80))
 w = np.exp(-(d / 8) ** 2 / 2) / (1 + np.exp(-(L - 64) / 4)) * np.clip((C - 11) / 8, 0, 1) / (1 + np.exp((C - 37) / 2.5))
 k = 1 - .9 * w
 res = np.stack([L + w * (tL - L) * .75, A * k + w * ta, B * k + w * tb], -1)
+# the mountain (a low-chroma grey shape behind the cathedral): lift it and cool it a little so it sits back in the haze
+H_, W_ = L.shape; yy, xx = np.mgrid[0:H_, 0:W_]
+mt = (np.clip((yy - 440) / 20, 0, 1) * np.clip((700 - yy) / 50, 0, 1)            # rows of the mountain
+      * np.clip((C - 0) / 1, 0, 1) * np.clip((16 - C) / 4, 0, 1)                 # greys only
+      * np.clip((L - 62) / 4, 0, 1) * np.clip((84 - L) / 3, 0, 1)                # its tone range
+      * (1 - np.clip((xx - 520) / 10, 0, 1) * np.clip((622 - xx) / 10, 0, 1)))   # not the lighthouse
+res[..., 0] += mt * 6.5
+res[..., 1] = res[..., 1] * (1 - mt * .6) + mt * 1.0
+res[..., 2] = res[..., 2] * (1 - mt * .8) - mt * 2.5
 rgb = (lab2rgb(res) * 255).round().astype(np.uint8)
 Image.fromarray(rgb).save(out, quality=92)
 print('#%02x%02x%02x' % tuple(rgb[0, rgb.shape[1] // 2]))

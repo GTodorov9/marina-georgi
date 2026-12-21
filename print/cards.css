@@ -94,8 +94,8 @@ figcaption { font-size: 11pt; color: #6b5a54; }
 
 /* ---------- A: flat, two-sided ---------- */
 .a-front { background: #ebd9ce; }
-.a-art { position: absolute; left: 0; bottom: -9mm; width: 100%; height: auto; display: block; }
-.a-front-text { position: absolute; left: 0; right: 0; top: 17mm; display: flex; flex-direction: column; align-items: center; gap: 3.2mm; color: #6a3b30; }
+.a-art { position: absolute; left: 0; bottom: -27mm; width: 100%; height: auto; display: block; }
+.a-front-text { position: absolute; left: 0; right: 0; top: 24mm; display: flex; flex-direction: column; align-items: center; gap: 3.2mm; color: #6a3b30; }
 .a-front .kicker { color: #7d4a3c; }
 .a-front .names { font-size: 24pt; }
 .a-front .names .amp { color: #8a4f2a; }
@@ -215,10 +215,11 @@ figure { max-width: var(--w); }
 .a-back .time { font-size: 15pt; }
 .a-back .qr { width: 24mm; height: 24mm; margin-top: 3mm; }
 
-/* back: no ruled panel; painted rose sprays in two opposite corners */
-.a-back { background: #f0e7de; }
-.roses { position: absolute; inset: 0; width: 100%; height: 100%; }
-.a-back .frame { border: 0; outline: 0; background: none; inset: 30mm 18mm 30mm; gap: 5mm; }
+/* back: no ruled panel; a painted band along the foot (roses and pines in the corners, sea between) */
+.a-back { background: #efe8df; }
+.band { position: absolute; left: 0; bottom: 0; width: 100%; height: auto; display: block; }
+.a-back .frame { border: 0; outline: 0; background: none; inset: 26mm 16mm 37mm; gap: 5mm; justify-content: flex-end; }
 .a-back .invite-line { margin-bottom: 0; font-size: 15pt; }
+.a-back .qr { border: 0; }
 
 @media print { body { background: #fff; } .face, .spread { box-shadow: none; } }
