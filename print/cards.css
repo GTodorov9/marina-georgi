@@ -105,29 +105,47 @@ figcaption { font-size: 11pt; color: #6b5a54; }
 .a-back .frame { gap: 3.6mm; }
 .a-back .seal { margin-bottom: -.5mm; }
 
-/* ---------- B: folded ---------- */
-.b-backcover { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3mm; }
-.b-backcover > * { position: relative; }
-.mono { font-size: 9.5pt; letter-spacing: .34em; color: var(--ink-soft); background: rgba(253, 250, 244, .93); padding: 1.2mm 2.5mm 1.2mm calc(2.5mm + .34em); border-radius: 3mm; }
-.b-cover { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3mm; }
-.b-art { width: 100%; height: auto; display: block; margin-top: -8mm; -webkit-mask-image: linear-gradient(#0000, #000 12%, #000 86%, #0000); mask-image: linear-gradient(#0000, #000 12%, #000 86%, #0000); }
-.b-cover .names { font-size: 22pt; margin-top: 1mm; }
-.b-in-left .frame { gap: 6mm; }
-.motto.big { font-size: 23pt; line-height: 1.12; color: var(--ink); font-weight: 400; }
-.story { font-size: 12.5pt; line-height: 1.35; color: var(--ink-soft); }
-.b-in-right .frame { gap: 5mm; }
-.when.big { font-size: 10.5pt; line-height: 1.5; }
-.when.big b { font-size: 17pt; font-weight: 500; letter-spacing: .12em; }
+/* ---------- back, proposal 1: left-aligned, plain paper, timeline ---------- */
+.v1 { background: #fbf7ef; text-align: left; padding: 15mm 14mm 12mm 17mm; display: flex; flex-direction: column; align-items: flex-start; }
+.v1::before { content: ""; position: absolute; left: 9mm; top: 12mm; bottom: 12mm; border-left: .25mm solid var(--gold); }
+.v1 .seal { position: absolute; right: 12mm; top: 12mm; width: 20mm; height: 20mm; }
+.v1 .names { font-size: 29pt; line-height: 1.08; margin: 3mm 0 5mm; }
+.v1 .names .amp { margin-left: 0; }
+.v1 .when { margin-top: 4mm; font-size: 10.5pt; }
+.timeline { display: grid; grid-template-columns: auto 1fr; column-gap: 5mm; row-gap: 6mm; margin-top: 12mm; align-items: center; }
+.timeline > div { border-left: .25mm solid rgba(169, 118, 47, .6); padding-left: 5mm; }
+.timeline .time { font-size: 17pt; }
+.timeline .what { margin-top: 0; }
+.v1 .qr-row { margin-top: auto; }
+.v1 .motto { margin-top: 6mm; }
 
-/* ---------- C: flat, single-sided ---------- */
-.c-front { display: flex; flex-direction: column; align-items: center; padding: 0 9mm 8mm; gap: 2.4mm; }
-.c-art { -webkit-mask-image: linear-gradient(#000 88%, #0000); mask-image: linear-gradient(#000 88%, #0000); width: 130mm; height: 74mm; object-fit: cover; object-position: 50% 46%; display: block; flex: none; margin-bottom: -3mm; }
-.c-front .names { font-size: 22pt; }
-.c-front .when { font-size: 10pt; }
-.c-front .rule { margin: 1.4mm 0 1mm; }
-.c-front .events { margin-top: 1.5mm; }
-.c-front .where { font-size: 12.5pt; }
-.qr-row.compact { margin: auto 0; gap: 4mm; padding-top: 2mm; }
+/* ---------- back, proposal 2: sky-coloured ground, arch, date first ---------- */
+.v2 { background: linear-gradient(#ecaf91, #f5cfb4); }
+.arch { position: absolute; inset: 17mm 9mm 9mm; background: #fdfaf4; border-radius: 56mm 56mm 0 0; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 3mm; padding: 0 7mm 7mm; }
+.arch::before { content: ""; position: absolute; inset: 1.6mm; border: .25mm solid var(--gold); border-radius: 54.4mm 54.4mm 0 0; }
+.v2 .seal { position: absolute; left: 50%; top: 6mm; transform: translateX(-50%); width: 22mm; height: 22mm; }
+.v2 .date-line { font-size: 17pt; color: var(--gold); }
+.v2 .when { font-size: 9.5pt; }
+.v2 .rule { margin: 1mm 0; }
+.v2 .names { font-size: 21pt; margin-bottom: 2mm; }
+.v2 .where { font-size: 12.5pt; }
+.v2 .what { letter-spacing: .2em; margin-right: -.2em; }
+.v2 .events.two .event { padding: 0 2mm; }
+.v2 .qr { width: 23mm; height: 23mm; margin-top: 2.5mm; }
+.v2 .qr-text { text-align: center; }
+
+/* ---------- back, proposal 3: names first, painting at the foot ---------- */
+.v3 { background: var(--cream); display: flex; flex-direction: column; align-items: center; padding: 12mm 9mm 0; gap: 3mm; }
+.v3-art { position: absolute; left: 0; bottom: -4mm; width: 100%; height: auto; -webkit-mask-image: linear-gradient(#0000, #000 22%); mask-image: linear-gradient(#0000, #000 22%); }
+.v3 > :not(.v3-art) { position: relative; }
+.v3 .names { font-size: 25pt; }
+.v3 .rule { margin: 1.5mm 0; }
+.v3 .when { font-size: 10pt; }
+.v3 .events { margin-top: 2mm; }
+.v3 .where { font-size: 12.5pt; }
+.qr-row.compact { gap: 4mm; margin-top: 3mm; }
 .qr-row.compact .qr { width: 23mm; height: 23mm; }
+figcaption b { display: inline-block; width: 6mm; height: 6mm; line-height: 6mm; text-align: center; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 500; margin-right: 1mm; }
+figure { max-width: var(--w); }
 
 @media print { body { background: #fff; } .face, .spread { box-shadow: none; } }
