@@ -5,8 +5,8 @@
   --ink: #5e3524;
   --ink-soft: #8a5a4c;
   --gold: #a9762f;
-  --w: 130mm;
-  --h: 180mm;
+  --w: 120mm;
+  --h: 170mm;
 }
 * { box-sizing: border-box; margin: 0; }
 body {
@@ -221,5 +221,22 @@ figure { max-width: var(--w); }
 .a-back .frame { border: 0; outline: 0; background: none; inset: 26mm 16mm 37mm; gap: 5mm; justify-content: flex-end; }
 .a-back .invite-line { margin-bottom: 0; font-size: 15pt; }
 .a-back .qr { border: 0; }
+
+/* ---------- final pass after the print review: 120 x 170 mm, one paper colour, QR on the paper ---------- */
+:root { --paper-card: #efe8df; --bleed: 0mm; }
+.a-front, .a-back { background: var(--paper-card); }
+.a-art { bottom: calc(-25mm * 1); }
+.a-front-text { top: calc(22mm + var(--bleed)); color: #5e3524; }
+.a-front .kicker { color: #8a5a4c; }
+.a-front .script.one { font-size: 32pt; }
+.a-back .frame { inset: calc(20mm + var(--bleed)) calc(14mm + var(--bleed)) calc(36mm + var(--bleed)); justify-content: flex-start; gap: 4.6mm; }
+.a-back .invite-line { font-size: 14.5pt; }
+.a-back .qr { width: 27.4mm; height: 27.4mm; padding: 2.7mm; background: none; border: .09mm solid rgba(169, 118, 47, .75); margin-top: 1.5mm; }
+.a-back .tiny { font-size: 7.6pt; letter-spacing: .22em; margin: auto -.22em 0 0; }
+/* print file: 3 mm bleed on every side; artwork runs into it, text stays on its trim-relative place */
+body.bleed { --bleed: 3mm; padding: 0; background: none; }
+body.bleed header, body.bleed h2, body.bleed .note, body.bleed figcaption { display: none; }
+body.bleed .option, body.bleed .row, body.bleed figure { margin: 0; gap: 0; max-width: none; display: block; }
+body.bleed .face { width: calc(var(--w) + 6mm); height: calc(var(--h) + 6mm); box-shadow: none; break-after: page; }
 
 @media print { body { background: #fff; } .face, .spread { box-shadow: none; } }

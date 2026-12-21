@@ -21,9 +21,9 @@ lab = rgb2lab(a); L, A, B = lab[..., 0], lab[..., 1], lab[..., 2]; C = np.hypot(
 # weight: how much a pixel belongs to the peach ground (hue 44-80 deg, light, moderate chroma;
 # low-chroma greys such as the mountain and the lighthouse are left alone)
 d = np.maximum(0, np.maximum(44 - h, h - 80))
-w = np.exp(-(d / 8) ** 2 / 2) / (1 + np.exp(-(L - 64) / 4)) * np.clip((C - 11) / 8, 0, 1) / (1 + np.exp((C - 37) / 2.5))
-k = 1 - .9 * w
-res = np.stack([L + w * (tL - L) * .75, A * k + w * ta, B * k + w * tb], -1)
+w = np.exp(-(d / 8) ** 2 / 2) / (1 + np.exp(-(L - 60) / 4)) * np.clip((C - 11) / 8, 0, 1) / (1 + np.exp((C - 41) / 2))
+k = 1 - .96 * w
+res = np.stack([L + w * (tL - L) * .88, A * k + w * ta, B * k + w * tb], -1)
 # the mountain (a low-chroma grey shape behind the cathedral): lift it and cool it a little so it sits back in the haze
 H_, W_ = L.shape; yy, xx = np.mgrid[0:H_, 0:W_]
 mt = (np.clip((yy - 440) / 20, 0, 1) * np.clip((700 - yy) / 50, 0, 1)            # rows of the mountain
