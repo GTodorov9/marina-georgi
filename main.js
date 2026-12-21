@@ -654,7 +654,6 @@
     const err = document.getElementById("rsvpError");
     const ifYes = form.querySelector(".f-if-yes");
     const rest = form.querySelector(".f-rest");
-    const allergy = form.querySelector(".f-allergy");
     let lastFocus = null;
 
     const openSheet = () => {
@@ -769,12 +768,6 @@
       renderMenus();
     });
 
-    // "Имаме алергия" reveals a short text box
-    form.querySelector("[data-allergy]").addEventListener("change", (e) => {
-      allergy.hidden = !e.target.checked;
-      if (e.target.checked) allergy.focus();
-    });
-
     form.addEventListener("submit", async (e) => {
       e.preventDefault();
       err.hidden = true;
@@ -786,7 +779,6 @@
         data.adults = counts.adults;
         data.children = counts.children;
         data.menu = Object.entries(menuCounts).filter(([, n]) => n > 0).map(([k, n]) => `${k} × ${n}`).join(", ");
-        data.allergies = allergy.hidden ? "" : (fd.get("allergies") || "").trim();
       }
       data.submittedAt = new Date().toISOString();
 
