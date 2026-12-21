@@ -60,9 +60,9 @@ figcaption { font-size: 11pt; color: #6b5a54; }
 }
 
 /* ---------- shared type ---------- */
-.amp { font-family: "Ballet", "Cormorant Garamond", serif; font-weight: 400; font-style: normal; text-transform: none; letter-spacing: 0; margin: 0 .12em; }
+.amp { font-style: normal; letter-spacing: 0; margin: 0 .12em; }
 .names { font-weight: 300; font-size: 25pt; letter-spacing: .14em; text-transform: uppercase; line-height: 1.1; white-space: nowrap; margin-right: -.14em; }
-.names .amp { font-size: .8em; color: var(--gold); }
+.names .amp { font-size: .86em; color: var(--gold); }
 .names.sm { font-size: 17pt; font-weight: 400; }
 .kicker { font-size: 9.5pt; letter-spacing: .42em; text-transform: uppercase; margin-right: -.42em; color: var(--ink-soft); }
 .invite-line { font-style: italic; font-size: 12.5pt; line-height: 1.3; }
