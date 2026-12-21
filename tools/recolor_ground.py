@@ -36,5 +36,24 @@ res[..., 2] = res[..., 2] * (1 - mt * .8) - mt * 2.5
 rgb = (lab2rgb(res) * 255).round().astype(np.uint8)
 # the ground itself becomes transparent, so the card's one paper colour shows through on both sides
 alpha = (255 * (1 - np.clip(w * 1.18, 0, 1))).round().astype(np.uint8)
+# carry the sea down to the foot of the painting (where the sand used to be), so the art reaches the card's bottom edge
+from PIL import ImageFilter
+patch = rgb[1052:1098, 325:462]
+patch = np.concatenate([patch, patch[:, ::-1]], 1)                      # mirror sideways: seamless
+patch = np.concatenate([patch] * 3, 1)[:, :W_]
+rows = H_ - 1100
+strip = np.concatenate([patch[::-1], patch], 0)                          # mirror downwards: no stretching
+sea = np.concatenate([strip] * (rows // strip.shape[0] + 1), 0)[:rows]
+sea = np.asarray(Image.fromarray(sea).filter(ImageFilter.GaussianBlur(.8))).astype(float)
+wa = np.clip((np.arange(rows) - 2) / 14, 0, 1)[:, None]            # fades in under the real waterline
+# the lace ornament at the foot goes too: it sat on the sand and would float on the water
+orn = (np.clip((xx - 318) / 14, 0, 1) * np.clip((520 - xx) / 14, 0, 1) * np.clip((yy - 1102) / 10, 0, 1))
+alpha[:] = (alpha * (1 - orn)).round().astype(np.uint8)
+wa_full = np.zeros(H_); wa_full[1100:] = np.clip((np.arange(H_ - 1100) - 2) / 14, 0, 1)
+a_ = alpha[1100:].astype(float) / 255
+top = rgb[1100:].astype(float)
+oa = a_ + (1 - a_) * wa
+mix = (top * a_[..., None] + sea * ((1 - a_) * wa)[..., None]) / np.maximum(oa, 1e-6)[..., None]
+rgb[1100:] = mix.round().astype(np.uint8); alpha[1100:] = (oa * 255).round().astype(np.uint8)
 Image.fromarray(np.dstack([rgb, alpha]), 'RGBA').save(out, quality=92, exact=True)
 print('#%02x%02x%02x' % tuple(rgb[0, rgb.shape[1] // 2]))
