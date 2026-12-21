@@ -109,7 +109,12 @@ figcaption { font-size: 11pt; color: #6b5a54; }
 .a-back .tri b { color: var(--gold); }
 .a-back .yr { font-size: 8.5pt; }
 .a-back .events { gap: 3.2mm; }
-.a-back .qr { width: 24mm; height: 24mm; }
+.a-back .qr { width: 20mm; height: 20mm; padding: 1.2mm; margin-top: .5mm; }
+.a-back .script { font-size: 33pt; }
+.a-back .it.sm { margin-top: -1.8mm; color: var(--ink); }
+.a-back .tiny { color: var(--ink-soft); }
+.a-back .frame { gap: 2.9mm; padding: 5mm 8mm; }
+.a-back .time { font-size: 14pt; }
 
 /* ---------- back, proposal 1: left-aligned, plain paper, timeline ---------- */
 .v1 { background: #fbf7ef; text-align: left; padding: 15mm 14mm 12mm 17mm; display: flex; flex-direction: column; align-items: flex-start; }
