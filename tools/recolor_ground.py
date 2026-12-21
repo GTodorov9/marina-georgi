@@ -34,5 +34,7 @@ res[..., 0] += mt * 6.5
 res[..., 1] = res[..., 1] * (1 - mt * .6) + mt * 1.0
 res[..., 2] = res[..., 2] * (1 - mt * .8) - mt * 2.5
 rgb = (lab2rgb(res) * 255).round().astype(np.uint8)
-Image.fromarray(rgb).save(out, quality=92)
+# the ground itself becomes transparent, so the card's one paper colour shows through on both sides
+alpha = (255 * (1 - np.clip(w * 1.18, 0, 1))).round().astype(np.uint8)
+Image.fromarray(np.dstack([rgb, alpha]), 'RGBA').save(out, quality=92, exact=True)
 print('#%02x%02x%02x' % tuple(rgb[0, rgb.shape[1] // 2]))
