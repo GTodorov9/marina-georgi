@@ -120,8 +120,8 @@ body {
   100% { opacity: 0; transform: translateY(-56px) scale(.6); }
 }
 
-/* Decorative ampersand (Ballet), used in the seal monogram */
-.amp { font-family: "Ballet", "Cormorant Garamond", serif; font-style: normal; font-weight: 400; font-size: .8em; margin: 0 .04em; }
+/* Ampersand in the seal monogram: same typeface as the letters, slightly smaller */
+.amp { font-style: normal; font-size: .82em; margin: 0 .06em; }
 
 /* ================= INVITATION (phase 2) ================= */
 .invite {
