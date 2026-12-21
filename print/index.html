@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<title>Печатни покани · три варианта</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="cards.css">
+</head>
+<body>
+<header class="intro">
+  <h1>Печатни покани</h1>
+  <p>Три варианта в реален размер (13 × 18 см). Един и същ QR код за всички гости.</p>
+</header>
+
+<!-- ============ A: flat, two-sided ============ -->
+<section class="option" id="a">
+  <h2><b>А</b> Плоска картичка, двустранна</h2>
+  <p class="note">Лицето е за спомен: картината, имената и датата. Гърбът носи практичната информация и QR кода.</p>
+  <div class="row">
+    <figure>
+      <div class="face a-front" data-face="a-front">
+        <img class="a-art" src="../assets/hero.webp" alt="">
+        <div class="a-front-text">
+          <p class="kicker">Сватбен ден</p>
+          <p class="names">Марина <span class="amp">&amp;</span> Георги</p>
+          <p class="date-line"><span>05</span><i></i><span>06</span><i></i><span>2027</span></p>
+        </div>
+      </div>
+      <figcaption>Лице</figcaption>
+    </figure>
+    <figure>
+      <div class="face paper a-back" data-face="a-back">
+        <div class="frame">
+          <div class="seal"><span>М<span class="amp">&amp;</span>Г</span></div>
+          <p class="invite-line">С радост ви каним да споделите с нас<br>нашия сватбен ден</p>
+          <p class="names sm">Марина <span class="amp">&amp;</span> Георги</p>
+          <p class="when">събота · 05 юни 2027 · София</p>
+          <span class="rule"></span>
+          <div class="events">
+            <div class="event">
+              <p class="time">14:00</p>
+              <p class="what">Църковен ритуал</p>
+              <p class="where">Катедрален храм „Света Неделя“</p>
+              <p class="addr">пл. „Света Неделя“ 20</p>
+            </div>
+            <div class="event">
+              <p class="time">17:00</p>
+              <p class="what">Тържество</p>
+              <p class="where">Резиденция Тера</p>
+              <p class="addr">бул. „Андрей Сахаров“ 56, Младост 1</p>
+            </div>
+          </div>
+          <span class="rule"></span>
+          <div class="qr-row">
+            <img class="qr" src="qr.svg" alt="QR код към поканата">
+            <div class="qr-text">
+              <p class="qr-title">Програма, карта и потвърждение</p>
+              <p>Сканирайте кода с камерата на телефона или отворете</p>
+              <p class="url">gtodorov9.github.io/marina-georgi</p>
+              <p class="rsvp">Моля, отговорете до <b>01 май 2027</b></p>
+            </div>
+          </div>
+          <p class="motto">От морето до планината</p>
+        </div>
+      </div>
+      <figcaption>Гръб</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ B: folded ============ -->
+<section class="option" id="b">
+  <h2><b>Б</b> Сгъната картичка</h2>
+  <p class="note">Корицата е само рисунка и имена. Вътре: поканата вляво, подробностите и QR кодът вдясно. Пунктирът показва сгъвката.</p>
+  <div class="row col">
+    <figure>
+      <div class="spread" data-face="b-outside">
+        <div class="face paper b-backcover">
+          <div class="seal"><span>М<span class="amp">&amp;</span>Г</span></div>
+          <p class="mono">05 · 06 · 2027</p>
+        </div>
+        <div class="face cream b-cover">
+          <img class="b-art" src="../assets/closing.webp" alt="">
+          <p class="names">Марина <span class="amp">&amp;</span> Георги</p>
+          <p class="kicker">Сватбен ден</p>
+        </div>
+      </div>
+      <figcaption>Отвън: гръб (вляво) и корица (вдясно)</figcaption>
+    </figure>
+    <figure>
+      <div class="spread" data-face="b-inside">
+        <div class="face paper b-in-left">
+          <div class="frame">
+            <p class="motto big">От морето<br>до планината</p>
+            <span class="rule"></span>
+            <p class="story">Тя е от Бургас, той е от София.<br>Нашата история продължава<br>и искаме да сте част от нея.</p>
+            <p class="invite-line">С радост ви каним да споделите с нас<br>нашия сватбен ден</p>
+            <p class="names sm">Марина <span class="amp">&amp;</span> Георги</p>
+          </div>
+        </div>
+        <div class="face paper b-in-right">
+          <div class="frame">
+            <p class="when big">събота<br><b>05 юни 2027</b><br>София</p>
+            <span class="rule"></span>
+            <div class="events">
+              <div class="event">
+                <p class="time">14:00</p>
+                <p class="what">Църковен ритуал</p>
+                <p class="where">Катедрален храм „Света Неделя“</p>
+                <p class="addr">пл. „Света Неделя“ 20</p>
+              </div>
+              <div class="event">
+                <p class="time">17:00</p>
+                <p class="what">Тържество</p>
+                <p class="where">Резиденция Тера</p>
+                <p class="addr">бул. „Андрей Сахаров“ 56, Младост 1</p>
+              </div>
+            </div>
+            <span class="rule"></span>
+            <div class="qr-row">
+              <img class="qr" src="qr.svg" alt="QR код към поканата">
+              <div class="qr-text">
+                <p class="qr-title">Програма, карта и потвърждение</p>
+                <p>Сканирайте кода с камерата на телефона или отворете</p>
+                <p class="url">gtodorov9.github.io/marina-georgi</p>
+                <p class="rsvp">Моля, отговорете до <b>01 май 2027</b></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <figcaption>Отвътре</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ C: flat, single-sided ============ -->
+<section class="option" id="c">
+  <h2><b>В</b> Плоска картичка, едностранна</h2>
+  <p class="note">Всичко е на едно лице. Гърбът остава празен (или с релефния десен на плика).</p>
+  <div class="row">
+    <figure>
+      <div class="face cream c-front" data-face="c-front">
+        <img class="c-art" src="../assets/closing.webp" alt="">
+        <p class="kicker">Сватбен ден</p>
+        <p class="names">Марина <span class="amp">&amp;</span> Георги</p>
+        <p class="when">събота · 05 юни 2027 · София</p>
+        <span class="rule"></span>
+        <div class="events two">
+          <div class="event">
+            <p class="time">14:00</p>
+            <p class="what">Църковен ритуал</p>
+            <p class="where">Катедрален храм<br>„Света Неделя“</p>
+            <p class="addr">пл. „Света Неделя“ 20</p>
+          </div>
+          <div class="event">
+            <p class="time">17:00</p>
+            <p class="what">Тържество</p>
+            <p class="where">Резиденция Тера</p>
+            <p class="addr">бул. „Андрей Сахаров“ 56,<br>Младост 1</p>
+          </div>
+        </div>
+        <div class="qr-row compact">
+          <img class="qr" src="qr.svg" alt="QR код към поканата">
+          <div class="qr-text">
+            <p class="qr-title">Програма, карта и потвърждение</p>
+            <p class="url">gtodorov9.github.io/marina-georgi</p>
+            <p class="rsvp">Моля, отговорете до <b>01 май 2027</b></p>
+          </div>
+        </div>
+      </div>
+      <figcaption>Лице</figcaption>
+    </figure>
+    <figure>
+      <div class="face paper c-back" data-face="c-back"></div>
+      <figcaption>Гръб (само релефен десен)</figcaption>
+    </figure>
+  </div>
+</section>
+</body>
+</html>

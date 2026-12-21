@@ -1,0 +1,133 @@
+/* Printed invitations: every card face is drawn in real millimetres (trim size 130 × 180 mm). */
+:root {
+  --cream: #f9efde;        /* background of the flamingo painting */
+  --paper: #f8f5f0;
+  --ink: #5e3524;
+  --ink-soft: #8a5a4c;
+  --gold: #a9762f;
+  --w: 130mm;
+  --h: 180mm;
+}
+* { box-sizing: border-box; margin: 0; }
+body {
+  background: #ddd5cc;
+  color: var(--ink);
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-variant-numeric: lining-nums;
+  padding: 10mm 8mm 20mm;
+}
+.intro, .option { max-width: 280mm; margin: 0 auto 14mm; }
+.intro h1 { font-weight: 400; font-size: 26pt; letter-spacing: .06em; }
+.intro p, .note { font-size: 13pt; color: #5b4a44; margin-top: 1mm; }
+.option h2 { font-weight: 500; font-size: 18pt; }
+.option h2 b { display: inline-block; width: 9mm; height: 9mm; line-height: 9mm; text-align: center; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 500; font-size: 13pt; margin-right: 2mm; }
+.row { display: flex; flex-wrap: wrap; gap: 10mm; margin-top: 6mm; }
+.row.col { flex-direction: column; }
+figure { display: flex; flex-direction: column; align-items: flex-start; gap: 2mm; }
+figcaption { font-size: 11pt; color: #6b5a54; }
+
+/* ---------- a card face ---------- */
+.face {
+  position: relative;
+  width: var(--w);
+  height: var(--h);
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 2mm 8mm rgba(70, 40, 30, .28);
+  background: var(--paper);
+}
+.face.cream { background: var(--cream); }
+/* the embossed envelope pattern, printed tone on tone */
+.face.paper::before {
+  content: "";
+  position: absolute; inset: 0;
+  background: url("../assets/paper.webp") center / cover;
+  opacity: .55;
+}
+.spread { display: flex; position: relative; width: calc(var(--w) * 2); box-shadow: 0 2mm 8mm rgba(70, 40, 30, .28); }
+.spread .face { box-shadow: none; flex: none; }
+.spread::after { content: ""; position: absolute; left: 50%; top: 0; bottom: 0; border-left: .3mm dashed rgba(94, 53, 36, .35); }
+
+/* cream panel with a fine double rule, so text never sits on the pattern */
+.frame {
+  position: absolute; inset: 7mm;
+  background: rgba(253, 250, 244, .93);
+  border: .25mm solid var(--gold);
+  outline: .25mm solid rgba(169, 118, 47, .45);
+  outline-offset: 1.2mm;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  padding: 7mm 8mm;
+}
+
+/* ---------- shared type ---------- */
+.amp { font-family: "Ballet", "Cormorant Garamond", serif; font-weight: 400; font-style: normal; text-transform: none; letter-spacing: 0; margin: 0 .12em; }
+.names { font-weight: 300; font-size: 25pt; letter-spacing: .14em; text-transform: uppercase; line-height: 1.1; white-space: nowrap; margin-right: -.14em; }
+.names .amp { font-size: .8em; color: var(--gold); }
+.names.sm { font-size: 17pt; font-weight: 400; }
+.kicker { font-size: 9.5pt; letter-spacing: .42em; text-transform: uppercase; margin-right: -.42em; color: var(--ink-soft); }
+.invite-line { font-style: italic; font-size: 12.5pt; line-height: 1.3; }
+.when { font-size: 11pt; letter-spacing: .2em; text-transform: uppercase; margin-right: -.2em; }
+.rule { display: block; width: 26mm; height: .25mm; background: var(--gold); position: relative; flex: none; }
+.rule::after { content: ""; position: absolute; left: 50%; top: 50%; width: 1.4mm; height: 1.4mm; background: var(--gold); transform: translate(-50%, -50%) rotate(45deg); }
+.motto { font-style: italic; font-size: 11pt; color: var(--ink-soft); letter-spacing: .04em; }
+
+.seal { width: 21mm; height: 21mm; background: url("../assets/seal.webp") center / contain no-repeat; display: grid; place-items: center; flex: none; }
+.seal > span { font-size: 9.5pt; font-weight: 600; color: #f3dfb2; letter-spacing: .02em; text-shadow: 0 .2mm .3mm rgba(60, 35, 5, .7); }
+.seal .amp { font-size: .8em; margin: 0 .05em; }
+
+.events { display: flex; flex-direction: column; gap: 4.5mm; }
+.events.two { flex-direction: row; gap: 0; width: 100%; }
+.events.two .event { flex: 1; padding: 0 3mm; }
+.events.two .event + .event { border-left: .25mm solid rgba(169, 118, 47, .55); }
+.time { font-size: 15pt; font-weight: 500; letter-spacing: .08em; color: var(--gold); line-height: 1.1; }
+.what { font-size: 9pt; letter-spacing: .3em; text-transform: uppercase; margin: .6mm -.3em .8mm 0; color: var(--ink-soft); }
+.where { font-size: 13.5pt; font-weight: 500; line-height: 1.15; }
+.addr { font-size: 10.5pt; font-style: italic; color: var(--ink-soft); }
+
+.qr-row { display: flex; align-items: center; gap: 5mm; text-align: left; }
+.qr { width: 26mm; height: 26mm; flex: none; padding: 1.6mm; background: #fffdf8; border: .25mm solid rgba(169, 118, 47, .6); }
+.qr-text { font-size: 9.5pt; line-height: 1.25; color: var(--ink-soft); }
+.qr-title { font-size: 11.5pt; font-weight: 600; color: var(--ink); margin-bottom: .8mm; }
+.url { font-size: 9.5pt; font-weight: 600; color: var(--ink); letter-spacing: .02em; }
+.rsvp { margin-top: 1.4mm; font-size: 10.5pt; font-style: italic; color: var(--ink); }
+.rsvp b { font-weight: 600; font-style: normal; }
+
+/* ---------- A: flat, two-sided ---------- */
+.a-front { background: #ecaf91; }
+.a-art { position: absolute; left: 0; bottom: -9mm; width: 100%; height: auto; display: block; }
+.a-front-text { position: absolute; left: 0; right: 0; top: 17mm; display: flex; flex-direction: column; align-items: center; gap: 3.2mm; color: #6a3b30; }
+.a-front .kicker { color: #7d4a3c; }
+.a-front .names { font-size: 24pt; }
+.a-front .names .amp { color: #8a4f2a; }
+.date-line { display: flex; align-items: center; gap: 3mm; font-size: 13pt; letter-spacing: .22em; }
+.date-line span { margin-right: -.22em; }
+.date-line i { width: 1.1mm; height: 1.1mm; background: currentColor; transform: rotate(45deg); opacity: .7; }
+.a-back .frame { gap: 3.6mm; }
+.a-back .seal { margin-bottom: -.5mm; }
+
+/* ---------- B: folded ---------- */
+.b-backcover { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3mm; }
+.b-backcover > * { position: relative; }
+.mono { font-size: 9.5pt; letter-spacing: .34em; color: var(--ink-soft); background: rgba(253, 250, 244, .93); padding: 1.2mm 2.5mm 1.2mm calc(2.5mm + .34em); border-radius: 3mm; }
+.b-cover { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3mm; }
+.b-art { width: 100%; height: auto; display: block; margin-top: -8mm; -webkit-mask-image: linear-gradient(#0000, #000 12%, #000 86%, #0000); mask-image: linear-gradient(#0000, #000 12%, #000 86%, #0000); }
+.b-cover .names { font-size: 22pt; margin-top: 1mm; }
+.b-in-left .frame { gap: 6mm; }
+.motto.big { font-size: 23pt; line-height: 1.12; color: var(--ink); font-weight: 400; }
+.story { font-size: 12.5pt; line-height: 1.35; color: var(--ink-soft); }
+.b-in-right .frame { gap: 5mm; }
+.when.big { font-size: 10.5pt; line-height: 1.5; }
+.when.big b { font-size: 17pt; font-weight: 500; letter-spacing: .12em; }
+
+/* ---------- C: flat, single-sided ---------- */
+.c-front { display: flex; flex-direction: column; align-items: center; padding: 0 9mm 8mm; gap: 2.4mm; }
+.c-art { -webkit-mask-image: linear-gradient(#000 88%, #0000); mask-image: linear-gradient(#000 88%, #0000); width: 130mm; height: 74mm; object-fit: cover; object-position: 50% 46%; display: block; flex: none; margin-bottom: -3mm; }
+.c-front .names { font-size: 22pt; }
+.c-front .when { font-size: 10pt; }
+.c-front .rule { margin: 1.4mm 0 1mm; }
+.c-front .events { margin-top: 1.5mm; }
+.c-front .where { font-size: 12.5pt; }
+.qr-row.compact { margin: auto 0; gap: 4mm; padding-top: 2mm; }
+.qr-row.compact .qr { width: 23mm; height: 23mm; }
+
+@media print { body { background: #fff; } .face, .spread { box-shadow: none; } }
