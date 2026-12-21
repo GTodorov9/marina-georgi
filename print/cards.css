@@ -93,7 +93,7 @@ figcaption { font-size: 11pt; color: #6b5a54; }
 .rsvp b { font-weight: 600; font-style: normal; }
 
 /* ---------- A: flat, two-sided ---------- */
-.a-front { background: #ecaf91; }
+.a-front { background: #ebd9ce; }
 .a-art { position: absolute; left: 0; bottom: -9mm; width: 100%; height: auto; display: block; }
 .a-front-text { position: absolute; left: 0; right: 0; top: 17mm; display: flex; flex-direction: column; align-items: center; gap: 3.2mm; color: #6a3b30; }
 .a-front .kicker { color: #7d4a3c; }
@@ -109,7 +109,7 @@ figcaption { font-size: 11pt; color: #6b5a54; }
 .a-back .tri b { color: var(--gold); }
 .a-back .yr { font-size: 8.5pt; }
 .a-back .events { gap: 3.2mm; }
-.a-back .qr { width: 20mm; height: 20mm; padding: 1.2mm; margin-top: .5mm; }
+.a-back .qr { width: 22mm; height: 22mm; padding: 1.3mm; margin-top: 2.5mm; }
 .a-back .script { font-size: 33pt; }
 .a-back .it.sm { margin-top: -1.8mm; color: var(--ink); }
 .a-back .tiny { color: var(--ink-soft); }
