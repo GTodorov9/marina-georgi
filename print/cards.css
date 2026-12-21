@@ -189,4 +189,21 @@ figure { max-width: var(--w); }
 .s6 .seal { width: 19mm; height: 19mm; }
 .s6 .tiny b, .s6 .tri b { color: var(--gold); }
 
+/* ---------- fronts without the painting ---------- */
+.mono { font-size: 10pt; letter-spacing: .34em; color: var(--ink-soft); background: rgba(253, 250, 244, .93); padding: 1.4mm 3mm 1.4mm calc(3mm + .34em); border-radius: 3mm; }
+.f1 { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5mm; }
+.f1.paper::before { opacity: .85; }
+.f1 > * { position: relative; }
+.f1 .seal { width: 36mm; height: 36mm; filter: drop-shadow(0 1mm 1.6mm rgba(70, 45, 20, .35)); }
+.f1 .seal > span { font-size: 16pt; }
+.f2 .frame { inset: 9mm; gap: 7mm; }
+.f2 .script, .f3 .script { color: var(--ink); font-size: 46pt; margin: 0; }
+.f2 .script span, .f3 .script span { font-size: 9.5pt; margin: 2.4mm 0 1.4mm; }
+.f2 .date-line { color: var(--gold); font-size: 14pt; }
+.f3 { background: #f8f3ea url("frame.svg") center / 100% 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6mm; }
+.f3 .tri { color: var(--ink); font-size: 8.5pt; margin-top: 2mm; }
+.f3 .tri span { width: 24mm; border-color: var(--gold); }
+.f3 .tri b { color: var(--gold); }
+.f3 .yr { margin-top: -3.5mm; font-size: 8.5pt; color: var(--ink-soft); }
+
 @media print { body { background: #fff; } .face, .spread { box-shadow: none; } }
