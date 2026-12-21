@@ -9,10 +9,10 @@ window.WEDDING = {
   dateYear: "2027",
   dateText: "05 юни 2027",
   // Countdown target: first moment of the day (Sofia is UTC+3 in June)
-  celebrationStart: "2027-06-05T14:00:00+03:00",
+  celebrationStart: "2027-06-05T14:30:00+03:00",
   // Day-of schedule (MOCK until confirmed with Terra Residence)
   schedule: [
-    { time: "14:00", title: "Църковен ритуал", place: "Катедрален храм „Света Неделя“" },
+    { time: "14:30", title: "Църковен ритуал", place: "Катедрален храм „Света Неделя“" },
     { time: "17:00", title: "Посрещане на гостите", place: "Резиденция Тера" },
     { time: "17:30", title: "Изнесен ритуал", place: "Английският двор" },
     { time: "19:00", title: "Вечеря", place: "Le Grand Salon" },
